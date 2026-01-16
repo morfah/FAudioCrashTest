@@ -1,0 +1,13 @@
+<Project>
+  <PropertyGroup>
+    <PublishReadyToRun>false</PublishReadyToRun>
+    <TieredCompilation>false</TieredCompilation>
+    <Version>0.0.0.1</Version>
+    <FileVersion>0.0.0.1</FileVersion>
+    <AssemblyVersion>0.0.0.1</AssemblyVersion>
+    <InformationalVersion>0.0.0.1-prealpha</InformationalVersion>
+    <Company>MorfStudios</Company>
+    <Authors>Morfar</Authors>
+    <Product>FAudio Crash Test</Product>
+  </PropertyGroup>
+</Project>

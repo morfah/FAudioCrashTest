@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/FNA/">
+    <Project Path="../../FNA/FNA.Core.csproj" />
+  </Folder>
+  <Project Path="FAudioCrash/FAudioCrash.csproj" />
+</Solution>

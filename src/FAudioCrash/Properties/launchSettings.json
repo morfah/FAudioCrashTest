@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "FAudioCrash": {
+      "commandName": "Project",
+      "nativeDebugging": true
+    }
+  }
+}
